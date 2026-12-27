@@ -1,0 +1,33 @@
+# FreeCAD backups and recovery files
+*.FCStd1
+*.FCStd2
+*.FCBak
+*.fcstd1
+
+# Autodesk / AutoCAD / Fusion backups and locks
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.autosave
+
+# SolidWorks temp and lock files
+~$*
+
+# Blender backups
+*.blend1
+*.blend2
+
+# LibreCAD / QCAD backups
+*.dxf~
+*~
+
+# Slicer output
+*.gcode
+
+# Editor and OS clutter
+.DS_Store
+Thumbs.db
+.directory
+*.swp
+*.tmp

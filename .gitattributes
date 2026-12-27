@@ -1,0 +1,23 @@
+# CAD and drawing formats that git should never try to diff or merge as text
+*.FCStd  binary
+*.f3d    binary
+*.f3z    binary
+*.skp    binary
+*.blend  binary
+*.dwg    binary
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary
+*.3mf    binary
+*.stl    binary
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+
+# Text-based formats: keep line endings stable
+*.step   text eol=lf
+*.stp    text eol=lf
+*.dxf    text eol=lf
+*.svg    text eol=lf
+*.scad   text eol=lf

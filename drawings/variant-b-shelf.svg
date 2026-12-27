@@ -1,0 +1,518 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-480 -480 3790 4530" width="1895" height="2265" font-family="DejaVu Sans, Arial, sans-serif">
+  <!-- Variant B: bridge shelf (monitor tier) along the back of the top. Units: mm.
+       Plan: origin = back-left corner of the desktop, x to the right, y towards the user.
+       View from above, looking from the chair to the back wall: return wall on the left, window on the right.
+       Below the plan: front elevation (same x as the plan) and section A-A on the chair axis. -->
+  <defs>
+    <pattern id="hatch" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="40" height="40" fill="#e9e9e9"/>
+      <line x1="0" y1="0" x2="0" y2="40" stroke="#9a9a9a" stroke-width="5"/>
+    </pattern>
+    <style>
+      .dim { stroke: #1a4fa0; stroke-width: 4; fill: none; }
+      .ext { stroke: #1a4fa0; stroke-width: 2; fill: none; stroke-dasharray: 10 8; }
+      .dimt { fill: #1a4fa0; font-size: 44px; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 12px; }
+      .dims { fill: #1a4fa0; font-size: 34px; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 10px; }
+      .lbl { fill: #222; font-size: 38px; paint-order: stroke; stroke: #fff; stroke-width: 10px; }
+      .small { font-size: 32px; }
+      .tiny { font-size: 28px; }
+      .mid { text-anchor: middle; }
+      .on { fill: #fff; font-size: 30px; text-anchor: middle; }
+      .bal { text-anchor: middle; font-weight: bold; }
+      .note { fill: #222; font-size: 31px; }
+      .head { fill: #222; font-size: 46px; font-weight: bold; }
+      .sub { fill: #222; font-size: 34px; font-weight: bold; }
+      .wood { fill: #e6c79a; stroke: #5a3d1e; stroke-width: 6; }
+      .shelf { fill: #cfa772; stroke: #5a3d1e; stroke-width: 5; }
+      .frame { fill: none; stroke: #1d7a3a; stroke-width: 5; stroke-dasharray: 26 12; }
+      .framef { fill: #1d7a3a; fill-opacity: 0.45; stroke: #1d7a3a; stroke-width: 4; }
+      .eq { fill: #fff; fill-opacity: 0.55; stroke: #333; stroke-width: 4; }
+      .eqd { fill: none; stroke: #333; stroke-width: 4; stroke-dasharray: 18 12; }
+      .mon { fill: #3a4656; stroke: #1c232d; stroke-width: 4; }
+      .uw { fill: none; stroke: #8a2be2; stroke-width: 5; stroke-dasharray: 30 14; }
+      .sup { fill: none; stroke: #5a3d1e; stroke-width: 3; stroke-dasharray: 12 8; }
+      .axis { stroke: #888; stroke-width: 4; stroke-dasharray: 40 14 8 14; fill: none; }
+      .body { fill: #bbb; fill-opacity: 0.45; stroke: #888; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <rect x="-480" y="-480" width="3790" height="4530" fill="#fff"/>
+
+
+  <!-- ======================= 1. TOP PLAN ======================= -->
+  <!-- Walls: back, return wall (left), window wall (right) -->
+  <rect x="-260" y="-140" width="2100" height="140" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <rect x="-260" y="0" width="240" height="870" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <rect x="1600" y="0" width="240" height="1270" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <text class="lbl small mid" x="-190" y="440" transform="rotate(-90 -190 440)">стіна</text>
+  <text class="lbl small mid" x="1720" y="440" transform="rotate(-90 1720 440)">вікно</text>
+
+  <!-- Radiator on the window wall -->
+  <rect x="1555" y="970" width="45" height="300" fill="#fff" stroke="#d22" stroke-width="6"/>
+  <text class="lbl small" x="1380" y="1160" fill="#d22">радіатор</text>
+
+  <!-- Chair (680 wide with armrests) -->
+  <rect x="260" y="800" width="680" height="470" rx="170" fill="none" stroke="#999" stroke-width="4" stroke-dasharray="20 14"/>
+
+  <!-- Desktop outline (same as revision 0) -->
+  <path class="wood" d="M 0 0 H 1500 V 920 Q 1500 950 1470 950 H 1090 Q 1050 950 1050 910 V 860
+           C 1050 620 330 640 150 735 Q 103 760 60 760 H 30 Q 0 760 0 730 Z"/>
+
+  <!-- Desk mat 900 x 380 -->
+  <rect x="150" y="285" width="900" height="380" rx="14" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="4 10"/>
+
+  <!-- Built-in socket box cutout 112 x 229, 145 from the left end, 35 from the back edge -->
+  <rect x="145" y="35" width="112" height="229" rx="6" fill="#fff" stroke="#5a3d1e" stroke-width="5"/>
+  <text class="lbl tiny mid" x="201" y="110" transform="rotate(-90 201 110)" dy="10">112×229</text>
+
+  <!-- Wall socket, back-left corner -->
+  <circle cx="-20" cy="45" r="24" fill="#f80" stroke="#a50" stroke-width="5"/>
+  <text class="lbl small" x="-470" y="-170">розетки в стіні</text>
+  <line x1="-330" y1="-155" x2="-38" y2="32" stroke="#a50" stroke-width="4"/>
+
+  <rect x="270" y="-24" width="220" height="22" fill="#f80" stroke="#a50" stroke-width="3"/>
+  <!-- Sit-stand frame seen through the top: feet 30..730, columns on y=310, crossbar 275..345 -->
+  <g class="frame">
+    <rect x="50" y="30" width="80" height="700" rx="12"/>
+    <rect x="1250" y="30" width="80" height="700" rx="12"/>
+    <rect x="130" y="275" width="1120" height="70"/>
+    <!-- steel stiffeners 40x20 under the printer wing -->
+    <rect x="1120" y="360" width="30" height="565" stroke-width="3"/>
+    <rect x="1420" y="360" width="30" height="565" stroke-width="3"/>
+  </g>
+  <rect class="framef" x="50" y="285" width="80" height="50"/>
+  <rect class="framef" x="1250" y="285" width="80" height="50"/>
+
+  <!-- Items standing on the desktop under the shelf (dashed = hidden by the shelf) -->
+  <rect class="eqd" x="405" y="140" width="360" height="250"/>
+  <rect class="eqd" x="772" y="138" width="130" height="130"/>
+
+  <!-- Bridge shelf: 380..1480, 260 deep, corner part up to 415 deep; U-slots above holes 2-5 -->
+  <path class="shelf" fill-opacity="0.82" d="M 380 0 H 425 V 72 A 35 35 0 0 0 495 72 V 0 H 565 V 72 A 35 35 0 0 0 635 72 V 0
+           H 705 V 72 A 35 35 0 0 0 775 72 V 0 H 845 V 72 A 35 35 0 0 0 915 72 V 0
+           H 1480 V 415 L 912 150 Q 890 140 890 165 V 240 Q 890 260 870 260 H 380 Z"/>
+  <!-- shelf supports under it -->
+  <g class="sup">
+    <rect x="380" y="0" width="20" height="260"/><rect x="510" y="10" width="20" height="110"/>
+    <rect x="790" y="10" width="20" height="110"/><rect x="1010" y="10" width="20" height="175"/>
+    <rect x="1460" y="0" width="20" height="400"/><circle cx="1240" cy="255" r="15"/>
+  </g>
+  <!-- re-draw hidden items over the shelf so they stay visible -->
+  <rect class="eqd" x="405" y="140" width="360" height="250" stroke-opacity="0.55"/>
+  <rect class="eqd" x="772" y="138" width="130" height="130" stroke-opacity="0.55"/>
+
+  <!-- Five through-holes Ø60: 320, 460, 600, 740, 880; 80 from the back edge -->
+  <g fill="#fff" stroke="#5a3d1e" stroke-width="5">
+    <circle cx="320" cy="80" r="30"/><circle cx="460" cy="80" r="30"/><circle cx="600" cy="80" r="30"/>
+    <circle cx="740" cy="80" r="30"/><circle cx="880" cy="80" r="30"/>
+  </g>
+  <g class="lbl tiny mid" fill="#5a3d1e">
+    <text x="320" y="24">1</text><text x="460" y="24">2</text><text x="600" y="24">3</text><text x="740" y="24">4</text><text x="880" y="24">5</text>
+  </g>
+
+  <!-- Items on the shelf -->
+  <rect class="eq" x="1060" y="85" width="180" height="85"/>
+  <rect class="eq" x="1335" y="130" width="120" height="210"/>
+  <circle cx="1425" cy="60" r="17" fill="#e69a00" stroke="#8a5a00" stroke-width="4"/>
+  <circle cx="530" cy="150" r="15" fill="#e69a00" stroke="#8a5a00" stroke-width="4"/>
+  <text class="lbl small" x="1045" y="60">полиця +110</text>
+
+  <!-- Monitor arms: poles in holes 3 and 5, mic arm in hole 1 -->
+  <g stroke="#444" stroke-width="12" stroke-linecap="round">
+    <line x1="600" y1="80" x2="600" y2="185"/>
+    <line x1="880" y1="80" x2="1132" y2="280"/>
+  </g>
+  <g fill="#444"><circle cx="600" cy="80" r="19"/><circle cx="880" cy="80" r="19"/><circle cx="320" cy="80" r="15"/></g>
+
+  <!-- Fallback: one 34-inch ultrawide, 815 wide, centred on the chair axis -->
+  <rect class="uw" x="192" y="176" width="816" height="68"/>
+  <!-- Primary monitor 27", 615 wide, centred on the chair axis, screen face at y=235 -->
+  <rect class="mon" x="292" y="185" width="616" height="50"/>
+  <text class="on" x="445" y="221">27″ — 615</text>
+  <!-- Second monitor 32" in portrait (425 wide in plan), turned 25 degrees -->
+  <polygon class="mon" points="918,235 1303.2,414.6 1324.3,369.3 939.1,189.7"/>
+  <text class="on" x="1121" y="302" transform="rotate(25 1121 302)" dy="11">32″ портрет — 425</text>
+
+  <!-- Laptop, open position on the left wing -->
+  <rect class="eq" x="12" y="340" width="360" height="250" rx="8"/>
+  <!-- Console, vertical, back-left -->
+  <rect class="eq" x="20" y="20" width="104" height="260" rx="8"/>
+  <!-- Split keyboard with palm rests, mouse -->
+  <g class="eq">
+    <rect x="385" y="450" width="150" height="200" rx="12"/><rect x="665" y="450" width="150" height="200" rx="12"/>
+    <rect x="840" y="450" width="200" height="200" rx="12"/>
+  </g>
+  <g stroke="#333" stroke-width="3"><line x1="385" y1="585" x2="535" y2="585"/><line x1="665" y1="585" x2="815" y2="585"/></g>
+
+  <!-- A1 mini: body 347 x 315, moving-bed envelope 370 x 430 -->
+  <rect class="eqd" x="1095" y="500" width="370" height="430"/>
+  <rect class="eq" x="1107" y="560" width="347" height="315"/>
+  <text class="lbl mid" x="1280" y="725">A1 mini</text>
+  <text class="lbl tiny mid" x="1280" y="768">корпус 347×315</text>
+  <text class="lbl tiny mid" x="1280" y="806">зона руху 370×430</text>
+
+  <!-- Chair axis = section A-A; eye point -->
+  <line class="axis" x1="600" y1="-140" x2="600" y2="1330"/>
+  <circle cx="600" cy="790" r="13" fill="#1a4fa0"/>
+  <text class="lbl tiny" x="622" y="800" fill="#1a4fa0">очі</text>
+  <text class="lbl mid" x="600" y="1130">крісло 680</text>
+  <text class="lbl small mid" x="600" y="1322">вісь крісла = розріз А–А</text>
+
+<circle cx="224" cy="210" r="25" fill="#fff" stroke="#8a2be2" stroke-width="3"/><text class="bal" x="224" y="220" font-size="28" fill="#8a2be2">3</text>
+<circle cx="868" cy="210" r="22" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="868" y="219" font-size="24" fill="#222">1</text>
+<line x1="1215" y1="455" x2="1235" y2="385" stroke="#222" stroke-width="3"/>
+<circle cx="1215" cy="455" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1215" y="465" font-size="28" fill="#222">2</text>
+<circle cx="192" cy="465" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="192" y="474" font-size="24" fill="#222">4A</text>
+<circle cx="470" cy="322" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="470" y="331" font-size="24" fill="#222">4B</text>
+<line x1="837" y1="318" x2="837" y2="262" stroke="#222" stroke-width="3"/>
+<circle cx="837" cy="318" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="837" y="328" font-size="28" fill="#222">5</text>
+<circle cx="1280" cy="640" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1280" y="650" font-size="28" fill="#222">6</text>
+<circle cx="1395" cy="235" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1395" y="245" font-size="28" fill="#222">7</text>
+<line x1="320" y1="150" x2="320" y2="95" stroke="#222" stroke-width="3"/>
+<circle cx="320" cy="150" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="320" y="160" font-size="28" fill="#222">8</text>
+<line x1="468" y1="150" x2="516" y2="150" stroke="#222" stroke-width="3"/>
+<circle cx="468" cy="150" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="468" y="160" font-size="28" fill="#222">9</text>
+<line x1="1368" y1="60" x2="1408" y2="60" stroke="#222" stroke-width="3"/>
+<circle cx="1368" cy="60" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1368" y="69" font-size="24" fill="#222">10</text>
+<circle cx="72" cy="150" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="72" y="159" font-size="24" fill="#222">11</text>
+<circle cx="1150" cy="128" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1150" y="137" font-size="24" fill="#222">12</text>
+<circle cx="460" cy="515" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="460" y="524" font-size="24" fill="#222">13</text>
+<circle cx="740" cy="515" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="740" y="524" font-size="24" fill="#222">13</text>
+<circle cx="940" cy="550" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="940" y="559" font-size="24" fill="#222">14</text>
+
+  <!-- Plan dimensions -->
+<line class="ext" x1="0" y1="-150" x2="0" y2="-320"/>
+<line class="ext" x1="380" y1="-150" x2="380" y2="-230"/>
+<line class="ext" x1="1480" y1="-150" x2="1480" y2="-230"/>
+<line class="ext" x1="1500" y1="-150" x2="1500" y2="-320"/>
+<g class="dim"><line x1="0" y1="-200" x2="380" y2="-200"/><line x1="0" y1="-230" x2="0" y2="-170"/><line x1="380" y1="-230" x2="380" y2="-170"/></g>
+<text class="dimt" x="190.0" y="-215">380</text>
+<g class="dim"><line x1="380" y1="-200" x2="1480" y2="-200"/><line x1="380" y1="-230" x2="380" y2="-170"/><line x1="1480" y1="-230" x2="1480" y2="-170"/></g>
+<text class="dimt" x="930.0" y="-215">полиця 1100</text>
+<g class="dim"><line x1="0" y1="-290" x2="1500" y2="-290"/><line x1="0" y1="-320" x2="0" y2="-260"/><line x1="1500" y1="-320" x2="1500" y2="-260"/></g>
+<text class="dimt" x="750.0" y="-305">1500</text>
+<text class="dims" x="-40" y="-305" style="text-anchor:end">зазор 20</text>
+<text class="dims" x="1575" y="-305">≈100</text>
+<g class="dim"><line x1="1500" y1="-290" x2="1600" y2="-290"/><line x1="-20" y1="-410" x2="-20" y2="-150"/><line x1="1600" y1="-410" x2="1600" y2="-150"/></g>
+<g class="dim"><line x1="-20" y1="-380" x2="1600" y2="-380"/><line x1="-20" y1="-410" x2="-20" y2="-350"/><line x1="1600" y1="-410" x2="1600" y2="-350"/></g>
+<text class="dimt" x="790.0" y="-395">ніша 1620 (до ремонту)</text>
+<g class="dim"><line x1="0" y1="-60" x2="880" y2="-60"/><line x1="0" y1="-85" x2="0" y2="-35"/><line x1="320" y1="-85" x2="320" y2="-35"/><line x1="460" y1="-85" x2="460" y2="-35"/><line x1="600" y1="-85" x2="600" y2="-35"/><line x1="740" y1="-85" x2="740" y2="-35"/><line x1="880" y1="-85" x2="880" y2="-35"/></g>
+<text class="dims" x="160" y="-72">320</text>
+<text class="dims" x="390" y="-72">140</text>
+<text class="dims" x="530" y="-72">140</text>
+<text class="dims" x="670" y="-72">140</text>
+<text class="dims" x="810" y="-72">140</text>
+<text class="lbl small" x="925" y="-48">5 × Ø60, 80 від заднього краю</text>
+<g class="dim"><line x1="-75" y1="0" x2="-75" y2="760"/><line x1="-105" y1="0" x2="-45" y2="0"/><line x1="-105" y1="760" x2="-45" y2="760"/></g>
+<text class="dimt" x="-75" y="380.0" transform="rotate(-90 -75 380.0)" dy="-14">760</text>
+<g class="dim"><line x1="-340" y1="0" x2="-340" y2="870"/><line x1="-370" y1="0" x2="-310" y2="0"/><line x1="-370" y1="870" x2="-310" y2="870"/></g>
+<text class="dimt" x="-340" y="435.0" transform="rotate(-90 -340 435.0)" dy="-14">стінка 870</text>
+<g class="dim"><line x1="-370" y1="0" x2="-270" y2="0"/><line x1="-370" y1="870" x2="-270" y2="870"/></g>
+<g class="dim"><line x1="1550" y1="0" x2="1550" y2="950"/><line x1="1520" y1="0" x2="1580" y2="0"/><line x1="1520" y1="950" x2="1580" y2="950"/></g>
+<text class="dimt" x="1550" y="475.0" transform="rotate(-90 1550 475.0)" dy="-14">950</text>
+<g class="dim"><line x1="1920" y1="0" x2="1920" y2="970"/><line x1="1890" y1="0" x2="1950" y2="0"/><line x1="1890" y1="970" x2="1950" y2="970"/></g>
+<text class="dimt" x="1920" y="485.0" transform="rotate(-90 1920 485.0)" dy="-14">до радіатора ≈970</text>
+<g class="dim"><line x1="1850" y1="0" x2="1950" y2="0"/><line x1="1610" y1="970" x2="1950" y2="970"/></g>
+<g class="dim"><line x1="1050" y1="1030" x2="1500" y2="1030"/><line x1="1050" y1="1000" x2="1050" y2="1060"/><line x1="1500" y1="1000" x2="1500" y2="1060"/></g>
+<text class="dimt" x="1275.0" y="1085">450</text>
+<g class="dim"><line x1="1050" y1="970" x2="1050" y2="1060"/><line x1="1500" y1="970" x2="1500" y2="1060"/></g>
+<g class="dim"><line x1="150" y1="900" x2="1050" y2="900"/><line x1="150" y1="870" x2="150" y2="930"/><line x1="1050" y1="870" x2="1050" y2="930"/></g>
+<text class="dimt" x="600.0" y="955">виріз 900</text>
+<text class="dimt" x="600" y="748">глибина по осі ≈670</text>
+<g class="dim"><line x1="600" y1="235" x2="600" y2="790"/></g>
+<text class="dimt" x="600" y="520" transform="rotate(-90 600 520)" dy="-14">≈555</text>
+
+  <!-- ======================= Legend and notes ======================= -->
+<text class="head" x="2045" y="-400">Варіант B — полиця-міст</text>
+<circle cx="2075" cy="-349" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="-339" font-size="28" fill="#222">1</text>
+<text class="note" x="2120" y="-338">Монітор 27″ (615×365) — основний, по осі крісла,</text>
+<text class="note" x="2120" y="-296">кронштейн в отворі 3, екран над полицею</text>
+<circle cx="2075" cy="-265" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="-255" font-size="28" fill="#222">2</text>
+<text class="note" x="2120" y="-254">Монітор 32″ — у портреті (425×715), кут 25°, отвір 5.</text>
+<text class="note" x="2120" y="-212">Горизонтально (715) не стає: або за край x=1500,</text>
+<text class="note" x="2120" y="-170">або над зону принтера — див. примітки</text>
+<circle cx="2075" cy="-139" r="25" fill="#fff" stroke="#8a2be2" stroke-width="3"/><text class="bal" x="2075" y="-129" font-size="28" fill="#8a2be2">3</text>
+<text class="note" x="2120" y="-128">Запасний варіант: один ультраширокий 34″ (815)</text>
+<circle cx="2075" cy="-97" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="-88" font-size="24" fill="#222">4A</text>
+<text class="note" x="2120" y="-86">Ноутбук 360×250 відкритий — ліве крило</text>
+<circle cx="2075" cy="-55" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="-46" font-size="24" fill="#222">4B</text>
+<text class="note" x="2120" y="-44">Ноутбук закритий (док-режим) — під полицею</text>
+<circle cx="2075" cy="-13" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="-3" font-size="28" fill="#222">5</text>
+<text class="note" x="2120" y="-2">Міні-ПК 130×130×50 — під полицею, порти до себе</text>
+<circle cx="2075" cy="29" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="39" font-size="28" fill="#222">6</text>
+<text class="note" x="2120" y="40">A1 mini на крилі, над правою опорою рами</text>
+<circle cx="2075" cy="71" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="81" font-size="28" fill="#222">7</text>
+<text class="note" x="2120" y="82">Котушка / сушарка філаменту — кутова полиця</text>
+<circle cx="2075" cy="113" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="123" font-size="28" fill="#222">8</text>
+<text class="note" x="2120" y="124">Мікрофон на пантографі — отвір 1</text>
+<circle cx="2075" cy="155" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="165" font-size="28" fill="#222">9</text>
+<text class="note" x="2120" y="166">Кільцеве світло: стійка з полиці; вебкамера на моніторі</text>
+<circle cx="2075" cy="197" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="206" font-size="24" fill="#222">10</text>
+<text class="note" x="2120" y="208">LED-панель — стійка на кутовій полиці</text>
+<circle cx="2075" cy="239" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="248" font-size="24" fill="#222">11</text>
+<text class="note" x="2120" y="250">Консоль вертикально (≈104×260×390)</text>
+<circle cx="2075" cy="281" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="290" font-size="24" fill="#222">12</text>
+<text class="note" x="2120" y="292">Док-станція / мережевий пристрій / блоки живлення</text>
+<circle cx="2075" cy="323" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="332" font-size="24" fill="#222">13</text>
+<text class="note" x="2120" y="334">Спліт-клавіатура з підставками під долоні</text>
+<circle cx="2075" cy="365" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2075" y="374" font-size="24" fill="#222">14</text>
+<text class="note" x="2120" y="376">Миша (килимок 900×380 — сірий пунктир)</text>
+<line class="frame" x1="2050" y1="417" x2="2100" y2="417"/>
+<text class="note" x="2120" y="428">Рама, 2 мотори: осі колон 90 і 1290 (1200), ніжки 700</text>
+<text class="note" x="2120" y="470">(y 30…730), поперечка y 275…345; 2 ребра 40×20 під крилом</text>
+<line class="uw" x1="2050" y1="505" x2="2100" y2="505"/>
+<text class="note" x="2120" y="516">Контур ультраширокого монітора (замість 1 + 2)</text>
+<line class="sup" x1="2050" y1="551" x2="2100" y2="551"/>
+<text class="note" x="2120" y="562">Опори полиці (щоки й ребра 20 мм) — під полицею</text>
+<text class="sub" x="2045" y="634">Полиця-міст</text>
+<text class="note" x="2045" y="674">1100 × 260 (у куті — до 415), дошка 20, просвіт 90, верх +110.</text>
+<text class="note" x="2045" y="711">Рухається разом зі стільницею. П-пази 70 мм над отворами 2–5.</text>
+<text class="note" x="2045" y="748">Отвори: 1 — мікрофон, 2 і 4 — кабелі, 3 і 5 — монітори.</text>
+<text class="sub" x="2045" y="797">Чому 32″ у портреті</text>
+<text class="note" x="2045" y="837">Щоб 715 мм не вийшли за x=1500, кут має бути ≥37°, і тоді</text>
+<text class="note" x="2045" y="874">правий край (y≈665) нависає над принтером (зона з y=500).</text>
+<text class="note" x="2045" y="911">У портреті правий край на y≈415 — 85 мм до зони принтера.</text>
+<text class="sub" x="2045" y="960">Принтер і вібрація</text>
+<text class="note" x="2045" y="1000">Над правою опорою; плита ≈40 мм на демпферах; друк у нижньому</text>
+<text class="note" x="2045" y="1037">положенні столу. Котушка на полиці — ≥540 мм від радіатора.</text>
+<text class="sub" x="2045" y="1086">Стільниця</text>
+<text class="note" x="2045" y="1126">20 мм + 2 сталеві ребра під крилом (виліт 220 за ніжку),</text>
+<text class="note" x="2045" y="1163">або щит 27–30 мм. Виріз під розетки: 145 від лівого торця,</text>
+<text class="note" x="2045" y="1200">35 від заднього краю (поперечка рами проходить перед ним).</text>
+<text class="sub" x="2045" y="1249">Припущення</text>
+<text class="note" x="2045" y="1289">Розміри техніки — типові, моделі не названі. Очі сидячи ≈ +520</text>
+<text class="note" x="2045" y="1326">над стільницею, ≈120 мм перед краєм вирізу. Системний блок</text>
+<text class="note" x="2045" y="1363">(опція) — на підлозі праворуч від правої опори.</text>
+
+  <!-- ======================= 2. FRONT ELEVATION (same x as the plan; heights from the floor at svg y=3300) ======================= -->
+  <line x1="-460" y1="1420" x2="3290" y2="1420" stroke="#bbb" stroke-width="3"/>
+  <text class="sub" x="-460" y="1490">Вид спереду (від крісла до задньої стіни). Стільниця на висоті 730, діапазон рами 600–1250</text>
+  <text class="sub" x="2060" y="1560">Розріз А–А по осі крісла (x = 600)</text>
+  <rect x="-260" y="1700" width="240" height="1600" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <rect x="1600" y="1700" width="240" height="1600" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <line x1="-300" y1="3300" x2="1880" y2="3300" stroke="#333" stroke-width="6"/>
+  <text class="lbl small mid" x="-190" y="1850" transform="rotate(-90 -190 1850)">стіна</text>
+  <text class="lbl small mid" x="1720" y="1850" transform="rotate(-90 1720 1850)">вікно</text>
+  <!-- window sill: height and projection unknown -->
+  <rect x="1535" y="2340" width="65" height="40" fill="#fff" stroke="#555" stroke-width="4" stroke-dasharray="14 10"/>
+  <text class="lbl tiny" x="1625" y="2315">підвіконня ?</text>
+  <text class="lbl tiny" x="1625" y="2355">(заміряти)</text>
+  <!-- radiator (nearer to the viewer, starts at y≈970) -->
+  <rect x="1555" y="2650" width="45" height="500" fill="#fff" stroke="#d22" stroke-width="5" stroke-dasharray="14 10"/>
+  <text class="lbl tiny" x="1625" y="2880" fill="#d22">радіатор</text>
+
+  <!-- knee zone -->
+  <rect x="300" y="2650" width="600" height="650" fill="#1a4fa0" fill-opacity="0.07" stroke="#1a4fa0" stroke-width="3" stroke-dasharray="14 10"/>
+  <text class="lbl small mid" x="600" y="2920" fill="#1a4fa0">зона колін 600 × 450</text>
+  <text class="lbl tiny mid" x="600" y="2965" fill="#1a4fa0">під поперечкою вільно 650; вона за 325 від краю</text>
+
+  <!-- frame: feet, columns, crossbar, stiffeners -->
+  <g class="framef">
+    <rect x="50" y="3270" width="80" height="30"/><rect x="1250" y="3270" width="80" height="30"/>
+    <rect x="60" y="2650" width="60" height="620"/><rect x="1260" y="2650" width="60" height="620"/>
+    <rect x="50" y="2590" width="1280" height="60"/>
+    <rect x="1120" y="2590" width="30" height="20"/><rect x="1420" y="2590" width="30" height="20"/>
+  </g>
+  <!-- socket box body under the top -->
+  <rect class="sup" x="145" y="2590" width="112" height="70"/>
+  <!-- optional tower PC on the floor -->
+  <rect x="1345" y="2850" width="200" height="450" fill="none" stroke="#999" stroke-width="4" stroke-dasharray="18 12"/>
+  <text class="lbl tiny mid" x="1445" y="3050" fill="#666">сист. блок</text>
+  <text class="lbl tiny mid" x="1445" y="3088" fill="#666">(опція)</text>
+  <!-- cable outlet in the back wall -->
+  <circle cx="1090" cy="3050" r="20" fill="#f80" stroke="#a50" stroke-width="5"/>
+  <text class="lbl tiny mid" x="1090" y="3110">вивід кабелю h=250</text>
+
+  <!-- desktop 20 mm -->
+  <rect class="wood" x="0" y="2570" width="1500" height="20"/>
+
+  <!-- shelf: clear 90, board 20, top +110; supports -->
+  <g class="shelf"><rect x="380" y="2480" width="20" height="90"/><rect x="1010" y="2480" width="20" height="90"/>
+    <rect x="1460" y="2480" width="20" height="90"/></g>
+  <g class="sup"><rect x="510" y="2480" width="20" height="90"/><rect x="790" y="2480" width="20" height="90"/></g>
+  <rect class="shelf" x="380" y="2460" width="1100" height="20"/>
+  <!-- under the shelf: closed laptop, mini PC -->
+  <rect class="eq" x="405" y="2550" width="360" height="20"/>
+  <rect class="eq" x="772" y="2520" width="130" height="50"/>
+
+  <!-- second monitor 32" portrait, turned 25 deg (projected width 385): bottom +70, top +785 -->
+  <rect x="918" y="1785" width="385" height="715" fill="#dfe6ee" stroke="#1c232d" stroke-width="5"/>
+  <text class="lbl small mid" x="1110" y="1910">32″ портрет</text>
+  <text class="lbl tiny mid" x="1110" y="1955">425 × 715, 25°</text>
+  <text class="lbl tiny mid" x="1110" y="2000">низ +70, верх +785</text>
+  <!-- primary monitor 27": bottom +125, top +490 -->
+  <rect x="292" y="2080" width="616" height="365" fill="#dfe6ee" stroke="#1c232d" stroke-width="5"/>
+  <text class="lbl small mid" x="715" y="2300">27″ — 615 × 365</text>
+  <text class="lbl tiny mid" x="715" y="2345">верх екрана +490</text>
+  <!-- ultrawide fallback 815 x 370 -->
+  <rect class="uw" x="192" y="2072" width="816" height="376"/>
+
+  <!-- ring light on a pole from the shelf, webcam on the monitor -->
+  <line x1="530" y1="2080" x2="530" y2="2038" stroke="#8a5a00" stroke-width="8"/>
+  <circle cx="600" cy="1910" r="142" fill="none" stroke="#e69a00" stroke-width="16"/>
+  <rect x="578" y="2048" width="44" height="32" rx="6" fill="#333"/>
+  <!-- LED panel on the corner shelf -->
+  <line x1="1425" y1="2240" x2="1425" y2="2010" stroke="#8a5a00" stroke-width="8"/>
+  <rect x="1355" y="1910" width="140" height="100" rx="8" fill="#ffe9b0" stroke="#8a5a00" stroke-width="4"/>
+  <!-- spool / dryer on the corner shelf -->
+  <rect class="eq" x="1335" y="2250" width="120" height="210"/>
+  <!-- console -->
+  <rect class="eq" x="20" y="2180" width="104" height="390" rx="8"/>
+  <!-- mic boom arm in hole 1 -->
+  <g stroke="#444" stroke-width="9" stroke-linecap="round" fill="none"><polyline points="320,2570 320,2260 395,1970 470,2140"/></g>
+  <rect x="455" y="2140" width="34" height="110" rx="12" fill="#444" transform="rotate(-25 470 2140)"/>
+  <!-- printer on the wing (nearest to the viewer) -->
+  <rect x="1107" y="2205" width="347" height="365" fill="#fff" fill-opacity="0.7" stroke="#333" stroke-width="4" stroke-dasharray="18 12"/>
+  <text class="lbl small mid" x="1215" y="2310">A1 mini</text>
+  <text class="lbl tiny mid" x="1215" y="2352">h = 365</text>
+
+  <!-- eye level -->
+  <line x1="140" y1="2050" x2="1340" y2="2050" stroke="#1a4fa0" stroke-width="3" stroke-dasharray="6 10"/>
+
+<circle cx="715" cy="2190" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="715" y="2200" font-size="28" fill="#222">1</text>
+<circle cx="965" cy="1830" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="965" y="1840" font-size="28" fill="#222">2</text>
+<circle cx="240" cy="2120" r="25" fill="#fff" stroke="#8a2be2" stroke-width="3"/><text class="bal" x="240" y="2130" font-size="28" fill="#8a2be2">3</text>
+<line x1="585" y1="2510" x2="585" y2="2548" stroke="#222" stroke-width="3"/>
+<circle cx="585" cy="2510" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="585" y="2519" font-size="24" fill="#222">4B</text>
+<circle cx="837" cy="2510" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="837" y="2520" font-size="28" fill="#222">5</text>
+<circle cx="1215" cy="2250" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1215" y="2260" font-size="28" fill="#222">6</text>
+<circle cx="1395" cy="2400" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1395" y="2410" font-size="28" fill="#222">7</text>
+<circle cx="395" cy="1915" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="395" y="1925" font-size="28" fill="#222">8</text>
+<circle cx="600" cy="1910" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="600" y="1920" font-size="28" fill="#222">9</text>
+<circle cx="1425" cy="1960" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="1425" y="1969" font-size="24" fill="#222">10</text>
+<circle cx="72" cy="2375" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="72" y="2384" font-size="24" fill="#222">11</text>
+<text class="dims" x="150" y="2035" style="text-anchor:start">очі ≈ +520</text>
+<g class="dim"><line x1="-340" y1="3300" x2="-340" y2="2570"/><line x1="-370" y1="3300" x2="-310" y2="3300"/><line x1="-370" y1="2570" x2="-310" y2="2570"/></g>
+<text class="dimt" x="-340" y="2935.0" transform="rotate(-90 -340 2935.0)" dy="-14">730 (600–1250)</text>
+<g class="dim"><line x1="-370" y1="2570" x2="-5" y2="2570" stroke-width="2"/></g>
+<g class="dim"><line x1="258" y1="2570" x2="258" y2="2445"/><line x1="238" y1="2570" x2="278" y2="2570"/><line x1="238" y1="2445" x2="278" y2="2445"/></g>
+<text class="dims" x="258" y="2507.5" transform="rotate(-90 258 2507.5)" dy="-14">125</text>
+<g class="dim"><line x1="165" y1="2570" x2="165" y2="2080"/><line x1="145" y1="2570" x2="185" y2="2570"/><line x1="145" y1="2080" x2="185" y2="2080"/></g>
+<text class="dimt" x="165" y="2325.0" transform="rotate(-90 165 2325.0)" dy="-14">490</text>
+<line class="ext" x1="165" y1="2080" x2="292" y2="2080"/>
+<line class="ext" x1="258" y1="2445" x2="292" y2="2445"/>
+<g class="dim"><line x1="1525" y1="2570" x2="1525" y2="2460"/><line x1="1507" y1="2570" x2="1543" y2="2570"/><line x1="1507" y1="2460" x2="1543" y2="2460"/></g>
+<text class="dims" x="1525" y="2515.0" transform="rotate(-90 1525 2515.0)" dy="-14">110</text>
+<g class="dim"><line x1="1000" y1="3300" x2="1000" y2="2650"/><line x1="980" y1="3300" x2="1020" y2="3300"/><line x1="980" y1="2650" x2="1020" y2="2650"/></g>
+<text class="dimt" x="1000" y="2780" transform="rotate(-90 1000 2780)" dy="-14">650</text>
+<g class="dim"><line x1="90" y1="3395" x2="1290" y2="3395"/><line x1="90" y1="3365" x2="90" y2="3425"/><line x1="1290" y1="3365" x2="1290" y2="3425"/></g>
+<text class="dimt" x="690.0" y="3380">1200 між осями колон</text>
+<g class="dim"><line x1="0" y1="3485" x2="1500" y2="3485"/><line x1="0" y1="3455" x2="0" y2="3515"/><line x1="1500" y1="3455" x2="1500" y2="3515"/></g>
+<text class="dimt" x="750.0" y="3470">1500</text>
+<line class="ext" x1="90" y1="3300" x2="90" y2="3425"/>
+<line class="ext" x1="1290" y1="3300" x2="1290" y2="3425"/>
+<line class="ext" x1="0" y1="2590" x2="0" y2="3515"/>
+<line class="ext" x1="1500" y1="2590" x2="1500" y2="3515"/>
+
+  <!-- ======================= 3. SECTION A-A on the chair axis x=600 (svg x = 2250 + plan y) ======================= -->
+  <rect x="2110" y="1700" width="140" height="1600" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <line x1="2080" y1="3300" x2="3290" y2="3300" stroke="#333" stroke-width="6"/>
+
+  <!-- knee zone 450 deep from the front edge -->
+  <rect x="2469" y="2590" width="450" height="710" fill="#1a4fa0" fill-opacity="0.07" stroke="#1a4fa0" stroke-width="3" stroke-dasharray="14 10"/>
+  <!-- seated person, schematic: seat, thigh, shin, head -->
+  <rect class="body" x="2810" y="2825" width="460" height="45" rx="10"/>
+  <rect class="body" x="2720" y="2685" width="530" height="140" rx="60"/>
+  <rect class="body" x="2705" y="2800" width="100" height="470" rx="40"/>
+  <circle class="body" cx="3135" cy="2050" r="95"/>
+
+  <!-- frame: foot 30..730, column on y=310, crossbar 275..345 -->
+  <g class="framef">
+    <rect x="2280" y="3270" width="700" height="30"/>
+    <rect x="2535" y="2650" width="50" height="620"/>
+    <rect x="2525" y="2590" width="70" height="60" fill-opacity="0.8"/>
+  </g>
+
+  <!-- printer wing and printer beyond the section plane -->
+  <rect x="2919" y="2570" width="281" height="20" fill="#e6c79a" fill-opacity="0.45" stroke="#5a3d1e" stroke-width="3" stroke-dasharray="14 10"/>
+  <rect class="eqd" x="2750" y="2205" width="430" height="365" stroke="#777" stroke-width="3"/>
+  <text class="lbl tiny" x="2950" y="2260" fill="#555">A1 mini</text>
+  <text class="lbl tiny" x="2950" y="2297" fill="#555">(на крилі,</text>
+  <text class="lbl tiny" x="2950" y="2334" fill="#555">за розрізом)</text>
+
+  <!-- desktop cut: 0..675 with hole 3 at y 50..110 -->
+  <rect class="wood" x="2250" y="2570" width="50" height="20"/>
+  <rect class="wood" x="2360" y="2570" width="559" height="20"/>
+  <!-- arm pole through hole 3 with clamp plate under the top -->
+  <rect x="2285" y="2590" width="90" height="12" fill="#444"/>
+  <rect x="2312" y="2170" width="36" height="430" fill="#444"/>
+  <rect x="2280" y="2558" width="100" height="12" fill="#444"/>
+  <line x1="2348" y1="2263" x2="2435" y2="2263" stroke="#444" stroke-width="14"/>
+  <!-- shelf: U-slot 0..107 at this x, board 107..260, rib behind -->
+  <rect class="sup" x="2260" y="2480" width="110" height="90"/>
+  <rect class="sup" x="2250" y="2460" width="107" height="20"/>
+  <rect class="shelf" x="2357" y="2460" width="153" height="20"/>
+  <!-- closed laptop under the shelf, mini PC beyond -->
+  <rect class="eq" x="2390" y="2550" width="250" height="20"/>
+  <rect class="eqd" x="2388" y="2520" width="130" height="50" stroke-width="3"/>
+  <!-- primary monitor 27": 185..235, bottom +125, top +490 -->
+  <rect class="mon" x="2435" y="2080" width="50" height="365"/>
+  <!-- ring light (edge-on) on a pole from the shelf; webcam -->
+  <line x1="2400" y1="2460" x2="2400" y2="1760" stroke="#8a5a00" stroke-width="8"/>
+  <rect x="2386" y="1760" width="28" height="300" rx="10" fill="#e69a00"/>
+  <rect x="2446" y="2048" width="48" height="32" rx="6" fill="#333"/>
+  <!-- keyboard with palm rest -->
+  <rect class="eq" x="2700" y="2540" width="200" height="30" rx="8"/>
+
+  <!-- eye point and sight lines -->
+  <circle cx="3040" cy="2050" r="13" fill="#1a4fa0"/>
+  <g stroke="#1a4fa0" stroke-width="3" stroke-dasharray="6 10">
+    <line x1="3040" y1="2050" x2="2485" y2="2080"/>
+    <line x1="3040" y1="2050" x2="2485" y2="2263"/>
+  </g>
+
+<line x1="2580" y1="2135" x2="2487" y2="2135" stroke="#222" stroke-width="3"/>
+<circle cx="2580" cy="2135" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2580" y="2145" font-size="28" fill="#222">1</text>
+<line x1="2670" y1="2500" x2="2632" y2="2548" stroke="#222" stroke-width="3"/>
+<circle cx="2670" cy="2500" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2670" y="2509" font-size="24" fill="#222">4B</text>
+<line x1="2310" y1="1830" x2="2384" y2="1830" stroke="#222" stroke-width="3"/>
+<circle cx="2310" cy="1830" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2310" y="1840" font-size="28" fill="#222">9</text>
+<line x1="2800" y1="2470" x2="2800" y2="2538" stroke="#222" stroke-width="3"/>
+<circle cx="2800" cy="2470" r="25" fill="#fff" stroke="#222" stroke-width="3"/><text class="bal" x="2800" y="2479" font-size="24" fill="#222">13</text>
+<text class="lbl tiny" x="3060" y="1915" fill="#1a4fa0">очі ≈ +520</text>
+<line class="ext" x1="2510" y1="2458" x2="2510" y2="1710"/>
+<g class="dim"><line x1="2250" y1="1730" x2="2510" y2="1730"/><line x1="2250" y1="1708" x2="2250" y2="1752"/><line x1="2510" y1="1708" x2="2510" y2="1752"/></g>
+<text class="dimt" x="2380.0" y="1715">260</text>
+<line class="ext" x1="2485" y1="2078" x2="2485" y2="1860"/>
+<line class="ext" x1="3040" y1="2038" x2="3040" y2="1860"/>
+<g class="dim"><line x1="2485" y1="1875" x2="3040" y2="1875"/><line x1="2485" y1="1853" x2="2485" y2="1897"/><line x1="3040" y1="1853" x2="3040" y2="1897"/></g>
+<text class="dims" x="2762.5" y="1860">око – екран ≈555</text>
+<g class="dim"><line x1="2205" y1="2570" x2="2205" y2="2460"/><line x1="2189" y1="2570" x2="2221" y2="2570"/><line x1="2189" y1="2460" x2="2221" y2="2460"/></g>
+<text class="dims" x="2205" y="2515.0" transform="rotate(-90 2205 2515.0)" dy="-14">110</text>
+<g class="dim"><line x1="2145" y1="2570" x2="2145" y2="2480"/><line x1="2129" y1="2570" x2="2161" y2="2570"/><line x1="2129" y1="2480" x2="2161" y2="2480"/></g>
+<text class="dims" x="2145" y="2525.0" transform="rotate(-90 2145 2525.0)" dy="-14">90</text>
+<g class="dim"><line x1="2550" y1="2570" x2="2550" y2="2445"/><line x1="2532" y1="2570" x2="2568" y2="2570"/><line x1="2532" y1="2445" x2="2568" y2="2445"/></g>
+<text class="dims" x="2550" y="2500" transform="rotate(-90 2550 2500)" dy="-14">125</text>
+<g class="dim"><line x1="2645" y1="2570" x2="2645" y2="2080"/><line x1="2625" y1="2570" x2="2665" y2="2570"/><line x1="2625" y1="2080" x2="2665" y2="2080"/></g>
+<text class="dimt" x="2645" y="2200" transform="rotate(-90 2645 2200)" dy="-14">490</text>
+<line class="ext" x1="2485" y1="2080" x2="2665" y2="2080"/>
+<text class="lbl tiny" x="2940" y="2628">стільниця 20</text>
+<g class="dim"><line x1="2595" y1="3050" x2="2919" y2="3050"/><line x1="2595" y1="3030" x2="2595" y2="3070"/><line x1="2919" y1="3030" x2="2919" y2="3070"/></g>
+<text class="dimt" x="2757.0" y="3035">325</text>
+<g class="dim"><line x1="2469" y1="3190" x2="2919" y2="3190"/><line x1="2469" y1="3170" x2="2469" y2="3210"/><line x1="2919" y1="3170" x2="2919" y2="3210"/></g>
+<text class="dims" x="2694.0" y="3175">зона колін 450</text>
+<text class="lbl tiny" x="2610" y="2640" fill="#1d7a3a">поперечка</text>
+<g class="dim"><line x1="2250" y1="3395" x2="2919" y2="3395"/><line x1="2250" y1="3365" x2="2250" y2="3425"/><line x1="2919" y1="3365" x2="2919" y2="3425"/></g>
+<text class="dimt" x="2584.5" y="3380">≈670 по осі крісла</text>
+<g class="dim"><line x1="2250" y1="3485" x2="3200" y2="3485"/><line x1="2250" y1="3455" x2="2250" y2="3515"/><line x1="3200" y1="3455" x2="3200" y2="3515"/></g>
+<text class="dimt" x="2725.0" y="3470">950 (крило)</text>
+<line class="ext" x1="2919" y1="2592" x2="2919" y2="3425"/>
+<line class="ext" x1="3200" y1="2592" x2="3200" y2="3515"/>
+<line class="ext" x1="2250" y1="3300" x2="2250" y2="3515"/>
+<g class="dim"><line x1="2180" y1="3300" x2="2180" y2="2590"/><line x1="2164" y1="3300" x2="2196" y2="3300"/><line x1="2164" y1="2590" x2="2196" y2="2590"/></g>
+<text class="dimt" x="2180" y="2970" transform="rotate(-90 2180 2970)" dy="-14">710</text>
+
+    <!-- ======================= Open problems ======================= -->
+  <line x1="-460" y1="3690" x2="3290" y2="3690" stroke="#bbb" stroke-width="3"/>
+  <text class="sub" x="-460" y="3750" fill="#b00">Не вирішено — перевірити до замовлення</text>
+  <text class="note" x="-460" y="3798">1. Поперечка рами проходить за 325 мм від краю вирізу, а зона колін має бути 450. Низ поперечки на 60 мм нижче стільниці (650 від підлоги при 730).</text>
+  <text class="note" x="-460" y="3838">   Відсунути її назад не дає корпус блока розеток (y 35…264). Вихід: рама без поперечки в цій зоні або блок розеток, повернутий уздовж заднього краю.</text>
+  <text class="note" x="-460" y="3886">2. Настінні розетки h = 800 (помаранчева смуга на задній стіні, x ≈ 270…490) стоять на рівні полиці: при стільниці на 730 полиця займає 820–840,</text>
+  <text class="note" x="-460" y="3926">   а вилки виступають на 40–70 мм. Задній край стільниці й полиця зачеплять вилки під час підйому. Потрібен відступ від стіни ≈80 мм або виїмка,</text>
+  <text class="note" x="-460" y="3966">   яка зачепить отвори 1 і 2. Спершу заміряти розетки на місці.</text>
+  <text class="note" x="-460" y="4014">3. Два монітори стають лише з 32″ у портреті: його верх на +785, тобто на 265 мм вище рівня очей. Для довгої роботи це незручно;</text>
+  <text class="note" x="-460" y="4054">   ергономічно кращий запасний варіант — один ультраширокий 34″ (фіолетовий контур), його лівий край висить над блоком розеток (низ екрана +122).</text>
+  <text class="note" x="-460" y="4102">4. Відкритий ноутбук (4A) стоїть за 13 мм від лівої половинки клавіатури й займає опору лівого передпліччя; закритий (4B) виступає на 130 мм з-під полиці.</text>
+  <text class="note" x="-460" y="4150">5. Принтер на рухомій стільниці: вібрація лишається компромісом навіть із плитою на демпферах; рама, виліт підвіконня і радіатор ще не заміряні.</text>
+  <text class="lbl" x="-460" y="4250">Варіант B — полиця-міст над задньою частиною стільниці: вид зверху, вид спереду, розріз. Розміри в мм, остаточні після замірів на місці.</text>
+</svg>

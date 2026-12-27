@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-480 -400 2480 1780" width="1240" height="890" font-family="DejaVu Sans, Arial, sans-serif">
+  <!-- Desk top plan, revision 0 (proposal). Units: mm. Origin: back-left corner of the desktop.
+       View from above, looking from the chair towards the back wall: return wall on the left, window on the right. -->
+  <defs>
+    <pattern id="hatch" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="40" height="40" fill="#e9e9e9"/>
+      <line x1="0" y1="0" x2="0" y2="40" stroke="#9a9a9a" stroke-width="5"/>
+    </pattern>
+    <style>
+      .dim { stroke: #1a4fa0; stroke-width: 4; fill: none; }
+      .dimt { fill: #1a4fa0; font-size: 44px; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 12px; }
+      .lbl { fill: #222; font-size: 38px; paint-order: stroke; stroke: #fff; stroke-width: 10px; }
+      .small { font-size: 32px; }
+    </style>
+  </defs>
+
+  <rect x="-480" y="-400" width="2480" height="1780" fill="#fff"/>
+
+  <!-- Walls: back, return wall (left), window wall (right) -->
+  <rect x="-260" y="-140" width="2100" height="140" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <rect x="-260" y="0" width="240" height="870" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <rect x="1600" y="0" width="240" height="1270" fill="url(#hatch)" stroke="#555" stroke-width="4"/>
+  <text class="lbl small" x="-140" y="440" transform="rotate(-90 -140 440)" text-anchor="middle">стіна</text>
+  <text class="lbl small" x="1720" y="440" transform="rotate(-90 1720 440)" text-anchor="middle">вікно</text>
+
+  <!-- Radiator on the window wall -->
+  <rect x="1555" y="970" width="45" height="300" fill="#fff" stroke="#d22" stroke-width="6"/>
+  <text class="lbl small" x="1380" y="1140" fill="#d22">радіатор</text>
+
+  <!-- Desktop outline -->
+  <path d="M 0 0 H 1500 V 920 Q 1500 950 1470 950 H 1090 Q 1050 950 1050 910 V 860
+           C 1050 620 330 640 150 735 Q 103 760 60 760 H 30 Q 0 760 0 730 Z"
+        fill="#e6c79a" stroke="#5a3d1e" stroke-width="7"/>
+
+  <!-- Cable slot and sockets, back-left -->
+  <!-- Built-in socket box cutout (same size as on the current desk), long side front to back -->
+  <rect x="160" y="60" width="112" height="229" rx="6" fill="#fff" stroke="#5a3d1e" stroke-width="5"/>
+  <text class="lbl small" x="216" y="175" text-anchor="middle" transform="rotate(-90 216 175)" dy="11">розетки 112×229</text>
+
+  <!-- Five through-holes for cables or monitor-arm grommet mounts -->
+  <g fill="#fff" stroke="#5a3d1e" stroke-width="5">
+    <circle cx="340" cy="80" r="30"/><circle cx="480" cy="80" r="30"/><circle cx="620" cy="80" r="30"/>
+    <circle cx="760" cy="80" r="30"/><circle cx="900" cy="80" r="30"/>
+  </g>
+  <text class="lbl small" x="620" y="165" text-anchor="middle">5 × Ø60, крок 140, 80 від краю</text>
+  <circle cx="-20" cy="45" r="24" fill="#f80" stroke="#a50" stroke-width="5"/>
+  <text class="lbl small" x="-440" y="-170">розетки</text>
+  <line x1="-300" y1="-160" x2="-35" y2="30" stroke="#a50" stroke-width="4"/>
+
+  <!-- Corner shelf, back-right -->
+  <path d="M 1500 0 H 1180 L 1500 320 Z" fill="#cfa772" stroke="#5a3d1e" stroke-width="5"/>
+  <text class="lbl small" x="1300" y="80">кут — ?</text>
+
+  <!-- Printer pocket on the window-side wing -->
+  <rect x="1090" y="550" width="370" height="370" fill="none" stroke="#333" stroke-width="5" stroke-dasharray="22 14"/>
+  <text class="lbl" x="1275" y="720" text-anchor="middle">A1 mini</text>
+  <text class="lbl small" x="1275" y="770" text-anchor="middle">370 × 370</text>
+
+  <!-- Sit-stand frame (two motors), seen through the top: feet, columns, crossbar -->
+  <g fill="none" stroke="#1d7a3a" stroke-width="5" stroke-dasharray="26 12">
+    <rect x="50" y="30" width="80" height="700" rx="12"/>
+    <rect x="1250" y="30" width="80" height="700" rx="12"/>
+    <rect x="130" y="310" width="1120" height="70"/>
+  </g>
+  <g fill="#1d7a3a" fill-opacity="0.45" stroke="#1d7a3a" stroke-width="4">
+    <rect x="50" y="320" width="80" height="50"/>
+    <rect x="1250" y="320" width="80" height="50"/>
+  </g>
+  <text class="lbl small" x="760" y="430" text-anchor="middle" fill="#1d7a3a">рама: колони 1200 між осями, ніжки 700</text>
+
+  <!-- Chair axis -->
+  <line x1="600" y1="-140" x2="600" y2="1250" stroke="#888" stroke-width="4" stroke-dasharray="40 14 8 14"/>
+  <text class="lbl" x="600" y="1120" text-anchor="middle">крісло</text>
+
+  <!-- Dimensions -->
+  <g class="dim">
+    <line x1="0" y1="-220" x2="1500" y2="-220"/><line x1="0" y1="-250" x2="0" y2="-150"/><line x1="1500" y1="-250" x2="1500" y2="-150"/>
+    <line x1="-20" y1="-320" x2="1600" y2="-320"/><line x1="-20" y1="-350" x2="-20" y2="-150"/><line x1="1600" y1="-350" x2="1600" y2="-150"/>
+    <line x1="45" y1="0" x2="45" y2="760"/>
+    <line x1="560" y1="0" x2="560" y2="672"/>
+    <line x1="1480" y1="0" x2="1480" y2="950"/>
+    <line x1="1050" y1="1030" x2="1500" y2="1030"/><line x1="1050" y1="970" x2="1050" y2="1060"/><line x1="1500" y1="970" x2="1500" y2="1060"/>
+    <line x1="150" y1="880" x2="1050" y2="880"/><line x1="150" y1="750" x2="150" y2="910"/>
+    <line x1="-340" y1="0" x2="-340" y2="870"/><line x1="-370" y1="0" x2="-270" y2="0"/><line x1="-370" y1="870" x2="-270" y2="870"/>
+    <line x1="1920" y1="0" x2="1920" y2="970"/><line x1="1850" y1="0" x2="1950" y2="0"/><line x1="1610" y1="970" x2="1950" y2="970"/>
+  </g>
+  <text class="dimt" x="750" y="-235">1500</text>
+  <text class="dimt" x="790" y="-335">ніша 1620 (до ремонту)</text>
+  <text class="dimt" x="45" y="380" transform="rotate(-90 45 380)" dy="-14">760</text>
+  <text class="dimt" x="560" y="520" transform="rotate(-90 560 520)" dy="-14">≈670</text>
+  <text class="dimt" x="1480" y="420" transform="rotate(-90 1480 420)" dy="-14">950</text>
+  <text class="dimt" x="1275" y="1085">450</text>
+  <text class="dimt" x="600" y="935">виріз 900</text>
+  <text class="dimt" x="-340" y="435" transform="rotate(-90 -340 435)" dy="-14">стінка 870</text>
+  <text class="dimt" x="1920" y="485" transform="rotate(-90 1920 485)" dy="-14">до радіатора ≈970</text>
+
+  <text class="lbl" x="-460" y="1340">Стільниця, вид зверху — ревізія 0 (пропозиція). Розміри в мм, остаточні після замірів на місці.</text>
+</svg>
